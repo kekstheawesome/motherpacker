@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support — Motherpacker</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --indigo: #5856D6;
+      --indigo-light: #EEF0FF;
+      --text: #1d1d1f;
+      --secondary: #6e6e73;
+      --bg: #f5f5f7;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 40px;
+      background: white;
+      border-bottom: 1px solid #e5e5ea;
+    }
+    .nav-logo {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--indigo);
+      text-decoration: none;
+    }
+    .nav-links { display: flex; gap: 28px; }
+    .nav-links a {
+      font-size: 14px;
+      color: var(--secondary);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .nav-links a:hover { color: var(--indigo); }
+
+    .hero {
+      background: linear-gradient(135deg, #EEF0FF 0%, #f5f5f7 100%);
+      padding: 60px 24px;
+      text-align: center;
+    }
+    .hero-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--indigo);
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      margin-bottom: 12px;
+    }
+    h1 { font-size: 40px; font-weight: 800; letter-spacing: -1px; margin-bottom: 14px; }
+    .hero p { font-size: 17px; color: var(--secondary); max-width: 480px; margin: 0 auto; line-height: 1.6; }
+
+    .container { max-width: 720px; margin: 0 auto; padding: 60px 24px 80px; }
+
+    /* FAQ */
+    .section-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--secondary);
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      margin-bottom: 20px;
+    }
+    .faq { margin-bottom: 48px; }
+    .faq-item {
+      background: white;
+      border-radius: 14px;
+      padding: 22px 24px;
+      margin-bottom: 10px;
+      box-shadow: 0 1px 6px rgba(0,0,0,0.05);
+    }
+    .faq-item h3 {
+      font-size: 15px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+    .faq-item p {
+      font-size: 14px;
+      color: var(--secondary);
+      line-height: 1.65;
+    }
+
+    /* Contact */
+    .contact-card {
+      background: white;
+      border-radius: 18px;
+      padding: 36px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+      text-align: center;
+    }
+    .contact-icon {
+      width: 60px;
+      height: 60px;
+      background: var(--indigo-light);
+      border-radius: 16px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      margin-bottom: 18px;
+    }
+    .contact-card h2 {
+      font-size: 22px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .contact-card p {
+      font-size: 15px;
+      color: var(--secondary);
+      line-height: 1.6;
+      margin-bottom: 24px;
+      max-width: 380px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .email-btn {
+      display: inline-block;
+      background: var(--indigo);
+      color: white;
+      padding: 13px 28px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 600;
+      transition: opacity 0.15s;
+    }
+    .email-btn:hover { opacity: 0.85; }
+
+    footer {
+      border-top: 1px solid #e5e5ea;
+      padding: 28px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+      background: white;
+    }
+    footer p { font-size: 13px; color: var(--secondary); }
+    .footer-links { display: flex; gap: 24px; }
+    .footer-links a { font-size: 13px; color: var(--secondary); text-decoration: none; }
+    .footer-links a:hover { color: var(--indigo); }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="index.html">motherpacker</a>
+    <div class="nav-links">
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <p class="hero-label">Support</p>
+    <h1>How can we help?</h1>
+    <p>Find answers to common questions below, or get in touch and we'll get back to you.</p>
+  </section>
+
+  <div class="container">
+
+    <div class="faq">
+      <p class="section-label">Frequently asked questions</p>
+
+      <div class="faq-item">
+        <h3>How does Motherpacker decide what to put on my list?</h3>
+        <p>Suggestions are based on your destination, travel dates, activities, and whether you have laundry access. We use your departure month to determine the season, adapt for hot or cold climates, and add activity-specific gear (beach towel, hiking boots, ski goggles, etc.) based on what you tell us you're doing.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Why does the laundry question affect my clothing count?</h3>
+        <p>If you'll be doing laundry every 3 days, you only need to pack for 3 days of clothes — not the whole trip. We scale your outfit count to your wash cycle so you pack lighter without running out.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Can I add or remove items from my list?</h3>
+        <p>Yes. Swipe left on any item to delete it, or tap the + button at the top right of the checklist to add your own. You can also assign it a category (Clothing, Electronics, Misc, etc.) when adding.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>How do I save a trip to come back to later?</h3>
+        <p>At the bottom of the checklist screen, tap "Save to History". Your trip will appear on the Home screen under upcoming trips, and in the My Trips tab after it's completed.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>How do I mark a trip as done?</h3>
+        <p>Open the trip from the Home screen or My Trips tab, scroll to the bottom of the checklist, and tap "Complete trip". This removes it from your home screen and archives it in your trip history.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Is my data backed up?</h3>
+        <p>All your trips are stored locally on your device using Apple's SwiftData framework. They are included in your iPhone's standard iCloud or iTunes backup, so they'll restore if you set up a new phone from backup. We don't store anything on our own servers.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>How do I delete a saved trip?</h3>
+        <p>In the My Trips tab, swipe left on any trip and tap Delete.</p>
+      </div>
+    </div>
+
+    <div class="contact-card">
+      <div class="contact-icon">✉️</div>
+      <h2>Still need help?</h2>
+      <p>Can't find what you're looking for? Send us an email and we'll get back to you as soon as we can.</p>
+      <a class="email-btn" href="mailto:hello@motherpacker.app">hello@motherpacker.app</a>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>© 2026 Motherpacker. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+  </footer>
+
+</body>
+</html>
